@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的咖啡色小天地</title>
+  <link rel="stylesheet" href="styles.css"> <!-- 引入通用樣式 -->
+  <style>
+    body {
+      font-family: "Microsoft JhengHei", sans-serif;
+      background: linear-gradient(to bottom right, #F6E9D0, #EADCC3);
+      margin: 0;
+      padding: 0;
+      color: #3B2C1A;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    header {
+      background-color: rgba(220, 199, 170, 0.9);
+      text-align: center;
+      padding: 50px 20px 80px;
+      border-bottom: 3px solid #6B4F3B;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.6em;
+      color: #5C3A21;
+    }
+
+    header p {
+      font-size: 1.1em;
+      color: #4B3A29;
+    }
+
+    nav {
+      text-align: center;
+      background-color: rgba(246, 233, 208, 0.9);
+      padding: 15px 0;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #3B2C1A;
+      margin: 0 10px;
+      font-weight: bold;
+      padding: 8px 16px;
+      border-radius: 20px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #6B4F3B;
+      color: #F6E9D0;
+      box-shadow: 0 3px 8px rgba(107,79,59,0.4);
+    }
+
+    section {
+      padding: 20px;
+      margin: 20px;
+      background-color: rgba(246, 233, 208, 0.7);
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: rgba(220, 199, 170, 0.85);
+      color: #3B2C1A;
+      font-size: 0.9em;
+      border-top: 2px solid #6B4F3B;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #DCC7AA;
+      color: #5C3A21;
+      padding: 10px 20px;
+      border-radius: 25px;
+      text-decoration: none;
+      box-shadow: 0 3px 8px rgba(107,79,59,0.3);
+      transition: 0.3s;
+      font-weight: bold;
+    }
+
+    .btn:hover {
+      background-color: #6B4F3B;
+      color: #F6E9D0;
+      transform: translateY(-3px);
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    /* 興趣區塊設計 */
+    .hobby {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+
+    .hobby-item {
+      background-color: #DCC7AA;
+      border-radius: 8px;
+      padding: 20px;
+      width: 250px;
+      margin: 10px;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .hobby-item:hover {
+      background-color: #6B4F3B;
+      color: #F6E9D0;
+      transform: translateY(-5px);
+      box-shadow: 0 4px 10px rgba(107,79,59,0.4);
+    }
+
+    .hobby-item h3 {
+      margin-top: 0;
+      color: #5C3A21;
+    }
+
+    .hobby-item p {
+      color: #3B2C1A;
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>我的咖啡色小天地 ☕</h1>
+    <p>溫暖的色調，平靜的心情。</p>
+    <div class="avatar">
+      <img src="images.png" alt="個人頭像" style="width:150px;border-radius:50%;">
+    </div>
+  </header>
+
+  <nav>
+    <a href="#" onclick="showPage('about')">個人簡介</a>
+    <a href="#" onclick="showPage('hobbies')">興趣</a>
+    <a href="#" onclick="showPage('contact')">聯絡我</a>
+  </nav>
+
+  <!-- 個人簡介區塊 -->
+  <section id="about" class="hidden">
+    <h2>個人簡介 🤎</h2>
+    <p>我是小晴，熱愛咖啡、插畫與設計。</p>
+    <p>我喜歡用色彩與文字表達我的思想，讓每一個日常都變得更加美麗。我也熱愛與朋友們分享我的創作與生活點滴。</p>
+    <p>想了解更多我的故事？ <a href="about.html" class="btn">點我繼續了解</a></p>
+  </section>
+
+  <!-- 興趣區塊 -->
+  <section id="hobbies" class="hidden">
+    <h2>我的興趣 🤎</h2>
+    <p>這些是我熱愛的活動與事物。</p>
+    <div class="hobby">
+      <div class="hobby-item">
+        <h3>插畫與設計</h3>
+        <p>用筆觸描繪日常，感受色彩的溫度。</p>
+      </div>
+      <div class="hobby-item">
+        <h3>攝影</h3>
+        <p>在光影中尋找故事，捕捉最真實的瞬間。</p>
+      </div>
+      <div class="hobby-item">
+        <h3>咖啡與甜點</h3>
+        <p>享受午後的靜謐時光，讓香氣充滿整個空間。</p>
+      </div>
+      <div class="hobby-item">
+        <h3>閱讀與寫作</h3>
+        <p>文字是靈魂的出口，讓思緒慢慢沉澱。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 聯絡我區塊 -->
+  <section id="contact" class="hidden">
+    <h2>聯絡我 💌</h2>
+    <p>如果你有任何問題或想交流，隨時寫信給我！</p>
+    <p><a href="mailto:hello@example.com" class="btn">hello@example.com</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 小晴的小天地 | Made with ☕ & 🤎</p>
+  </footer>
+
+  <script>
+    function showPage(page) {
+      // 隱藏所有區塊
+      var sections = document.querySelectorAll('section');
+      sections.forEach(function(section) {
+        section.classList.add('hidden');
+      });
+
+      // 顯示選中的區塊
+      var activeSection = document.getElementById(page);
+      if (activeSection) {
+        activeSection.classList.remove('hidden');
+      }
+    }
+
+    // 預設顯示「個人簡介」
+    showPage('about');
+  </script>
+
+</body>
+</html>
